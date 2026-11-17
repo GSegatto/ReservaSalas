@@ -2,7 +2,7 @@
 import type { Sala, SalaPayload } from '@/shared/types/sala'
 
 //Usa o Axios por meio do arquivo http.ts para fazer requisições HTTP à API
-
+//Organiza a comunicação
 //Preparação dos dados para o envio
 function criarFormData(payload: SalaPayload): FormData {
   const dados = new FormData()

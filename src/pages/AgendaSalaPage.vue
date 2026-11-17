@@ -28,18 +28,15 @@ const router = useRouter()
 const salaStore = useSalaStore()
 const reservaStore = useReservaStore()
 
-// Estados responsáveis pelas mensagens exibidas na tela.
+// Comportamentos da página
 const erro = ref('')
 const sucesso = ref('')
 
-// Controla os indicadores de carregamento da página e das reservas.
 const carregandoSala = ref(true)
 const carregandoReservas = ref(false)
 
-// Armazena as reservas carregadas para exibição no calendário.
 const reservas = ref<Reserva[]>([])
 
-// Armazena a reserva selecionada para exibir seus detalhes no modal.
 const reservaSelecionada = ref<Reserva | null>(null)
 
 // Controla a confirmação e o carregamento do cancelamento.
